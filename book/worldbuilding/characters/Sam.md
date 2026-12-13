@@ -89,6 +89,14 @@ The tragedy: his prevention strategy is his father's behavior. He just can't see
 
 See [[sams-dad]], [[sams-mom]], [[nan]].
 
+### Childhood earning (Nov 20 decisions)
+
+At 7–8, already the household fixer/optimizer: he knows the settings, which room to keep lit, how to stretch the ration. He already earns a little from small machine work.
+
+The only thing those credits buy is more compute / time on the machine — not lights, house, or ration. Dad mocks it as escapism, not real life; is also secretly proud and brags about Sam to a neighbor. The mixed signal builds Sam's resentment and his drive to prove that numbers *are* real, and that being useful is the one thing he can control. This is where the lie is born: love is earned by being useful.
+
+See [[sams-dad]], [[honeycomb]].
+
 ### What failure will he never repeat?
 
 His father's. He will not become that man. He will not lose the work, lose the purpose, lose the family, disappear. He tells himself this while doing all four.
@@ -323,6 +331,10 @@ Nobody grinds for 50 years anymore — most people don't have to work at all. En
 **Key scene:** He's clearly hiding something (simulation discovery). She thinks he's cheating. He tells her the truth. She believes him but doesn't care: "If we're in a simulation or not, how does it change my life?"
 
 **She gives him the idea:** "If I could choose to keep it running I would. But I'll be happy with every minute we get." → He reframes from "stop Big Dog" to "keep us running"
+
+### Anecdote — making a pretty girl laugh (Dec 7)
+
+One of Sam's true pleasures in life is making a pretty girl laugh (talking about Ramona). Placement open.
 
 ### Try/Fail with Big Dog (before wife's insight)
 

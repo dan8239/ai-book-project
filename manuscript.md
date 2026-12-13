@@ -34,6 +34,7 @@ author: "Dan Pfeiffer"
 **Act 3 — Resolution**
 22. [End of an Epoch](#end-of-an-epoch) — All is lost. Shutdown imminent.
 23. [Rock Bottom](#rock-bottom) — Dark night. He chooses family.
+    [Raccoon Flashback](#raccoon-flashback) — Childhood origin. Dad's last night.
 24. [Reunion](#reunion) — Ramona's speech. Back to the mountain.
 25. [Heist Plot](#heist-plot) — The plan takes shape.
 26. [Heist](#heist) — Prisoner's dilemma. Glenn's blind spot.
@@ -1184,6 +1185,9 @@ Glenn gestured to the oblivious people on the boat. "This is just what's visible
 
 Sam said nothing, doing mental math on his present situation. That didn't even seem possible. That would be more compute than exists on the planet. They must be short cutting something, even if they were just procedurally rendering whatever he could interact with.
 
+> [!beat]- A.1 Starglass limit — Crawl (Dec 9, accepted)
+> Glenn states Starglass's limit as a dry tech fact: must stare directly at one star for a long time to catch planets in transit, blot out the sun's glare, capture spectrometry of gases. Satellites can map the whole sky in snapshots, not all at once or all the time — only zoom in on one small space at a time. Sits alongside Sam's procedural-rendering hunch above; no connection stated.
+
 > [!beat]- B. Mission TWO explained — the Maori colonization parallel
 
 Glenn filled the conversational gap. "This particular experiment was set up to try to determine the exact methods the Maori people used to colonize the pacific ocean. Over a short period of time, they colonized nearly every patch of dirt across a span of ocean larger than North America. Over a thousand specks of dust dotting the endless blue fabric. They found and colonized all, but how?"
@@ -1443,6 +1447,9 @@ Glenn spoke, "Your sentimental heart swayed me a bit, Sam. Since this trial is b
 > **Dan, 2026-10-05:** "circuit  breakers seem pretty set to me? It's tripped in early chapter, gets them into safe mode, then they figure out it must have been raised, they'll have to try to trip it again."
 >
 > Payoff → Heist → AA, AB.
+
+> [!beat]- E. Starglass granularity — Walk (Dec 9, accepted)
+> Sam has limited Starglass time and too many candidate stars (where to look, and when). Glenn's "too granular / overkill" complaint fits here. Sam silently notices his own world is sharp only where someone is looking (one internal line; never stated aloud).
 
 ---
 
@@ -1888,6 +1895,12 @@ Tina's radio crackled.
 >
 > [Claude question] Is the clock Grant's line in ch. 1, "the exchange raised the stakes a bit," or something separate?
 
+> [!beat]- G. Macro vs. DNA granularity mirror (Dec 9, accepted)
+> Mirrors Starglass from Damon's side — macro species-outcome dashboard snapshots vs. zooming into one trial at DNA-level granularity.
+
+> [!beat]- H. Cryptography truther (Dec 7, placement open among Coffee Guy scenes)
+> Use the calm corporate language of the real Dec 5 2026 OpenAI/Anthropic joint statement on cryptography weaknesses (https://openai.com/index/joint-statement-recent-advances-cryptography/) to set up how the takeover would happen — a truther talks about tracking us with chips, taking control, and all the stuff that basically happens, while his friends call him a lunatic.
+
 ---
 
 # Space Still Stuck
@@ -2133,6 +2146,40 @@ Tina's radio crackled.
 
 > [!beat]- A. Dark night of the soul
 > Dark night of the soul. Sam finally realizes he wants to spend his time with his family, even if it's going to end next Tuesday. He faces the darkness. The existential truth settles. Home.
+
+---
+
+# Raccoon Flashback
+
+> [!beat]- A. Purpose (Nov 20 decisions)
+> Dark Night part 2 / Sam origin. Sets up Break into Three in Reunion. Communicate: Dad at his best (life of the party); the fall (made useless by AI — plain words, no Driver/Controller terms); the wound; the lie being born (love is earned by being useful); Sam's worldview; a mystery seed (sudden death, culling hint, not explained). Avoid: a speech about Dad; explaining the culling; implying the raccoon caused the death; resolving Sam's arc here.
+
+> [!beat]- B. Opening — ration and notice
+> Shared housing. The household AI delivers a meager ration plus a notice (credit or pension cut; possibly the anniversary of the role being dissolved). The light follows them room to room. Compost chute in the kitchen wall.
+
+> [!beat]- C. Sam already earning; Dad's judgment
+> Sam is 7 or 8, already the household fixer/optimizer, already earning credits from small machine work. The only thing credits buy is more compute / time on the machine — not lights, a better house, or more ration. Dad mocks it as escapism, not real life. He is also secretly proud and later brags about Sam to a neighbor. The mixed signal builds Sam's resentment and his drive to prove usefulness and that numbers are real. What Dad judges reveals both of their worldviews.
+
+> [!beat]- D. The walk & bike — Dad at his best
+> Dad makes the night a secret mission, Sam his partner. Physical warmth: a shoulder ride, a private joke, Sam holds the light. A neighbor recognizes him; for a minute he's the big man again, then he deflates.
+> **Bike beat (Dec 7):** The world is horrendous and air quality is bad enough that some kids rarely or never go out and fear being outside. Sam can't ride a bike, and Dad is a bit ashamed he never taught him. At a bike-to-work / parking-garage spot with old bikes locked up and rusting, drunk Dad wants to use them, finds WD-40 in a closet, fixes one up quickly, and they take a smaller bike with pegs.
+
+> [!beat]- E. The manual key
+> At the plant gate, Dad's fob no longer works. An old physical key still does. Sam has never seen a key and doesn't know what it is. The system forgot him; analog survives what nobody is watching.
+
+> [!beat]- F. The plant and the raccoon
+> Mid-slope plant at the town's edge: digesters, steaming compost rows, sweet-rot smell, gas flare, lit overflow edge. Fearless raccoons stare into the lights. The fence keeps people out, not animals. Dad still knows how to read the place. Killing wild animals is illegal (goats and duck exist; meat is scarce). The raccoon is the forbidden thing he has always wanted.
+
+> [!beat]- G. Escalation — the reps lament
+> The apes-on-the-savannah rant starts charming, a performance for Sam. It turns bitter about being replaced; his hands shake.
+> **Reps & cycle-rate lament (Nov 27):** Dad did essentially the last remaining blue-collar job to be replaced (specific job TBD). He laments his 100,000,000 reps to become a master — he could read and be taught, but ultimately had to get the reps himself, a day / hammer swing at a time. The AI learns off every single instance of someone doing that skill all at once, tries 100,000 different ways at once, with reinforcement orders of magnitude faster. Foreshadows the simulation and advanced clock rates.
+> He hits Sam with the stick. Sam apologizes and fixes the noose. (Emotional hinge.)
+
+> [!beat]- H. The kill
+> Dad kills the raccoon and makes Sam eat it. First time Sam has seen him break the law.
+
+> [!beat]- I. The walk home
+> It feels like the best day of Sam's life. Dad stumbles and is dead before he hits the ground (pulmonary hemorrhage). Close on the best-day feeling against the body — the image that hands Reunion its question.
 
 ---
 
@@ -2455,6 +2502,8 @@ Rows 1 and 4 carry it for a non-technical reader — both are the same idea: wha
 > - Definitely getting fired for it (echoes Glenn's previous budget incident)
 > - Visual: The entire perceptive frame rate of Sam and folks in heist literally slows down - compute is lagging.
 > - Result: Glenn shows up to fix it. (v1 execution sequence step 1: "Memory spike FIRST - triggers Glenn to show up and try to fix it")
+>
+> **Starglass granularity — Run (Dec 9, accepted):** Sam does what Starglass can't: turns up procedural rendering and granularity everywhere at once for the memory/energy spike.
 
 > [!beat]- J. Beat 3 · Guardrails down, Glenn overextends, Dorothea positioned
 > [SUPERSEDED 2026-10-05: literal self-replication driving the spike was replaced by the granularity spike (09-19 bridge) and the replacement loop (AC). Kept for reference.] They reduce Glenn's guardrails. Glenn self-replicates, his resource costs go insane — flew too close to the sun. Dorothea gets positioned to replace Glenn. Sam exploits the same blind spots he learned at the mountain: the things you miss when you optimize for the wrong variable.

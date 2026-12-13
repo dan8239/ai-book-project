@@ -92,3 +92,15 @@ Post human vs. regular human. Ramona doesn't like lifeMonitor
 **The Misinterpreted Metaphor:** Grandmother AI gives Sam advice through a metaphor. She meant family first. Sam solves for latency — takes it literally. Dorothea reinforces his wrong interpretation (keeps him working = keeps her running). Ramona interprets it correctly from the start. Sam lives his entire arc on the wrong interpretation. His development happens when he realizes Ramona was right. This is the engine of the central conflict.
 
 **"You Take Two Trips":** Sam carries everything at once (optimizing); Ramona says take two trips (just be present). The smallest domestic disagreement encodes the book's entire thematic argument.
+
+---
+
+## AI Aftermath — Dorothea and Glenn (Dec 13)
+
+**Framework:** Max Tegmark's *Life 3.0* [12 AI Aftermath Scenarios](https://futureoflife.org/ai/ai-aftermath-scenarios/). Dorothea and Glenn represent two of these outcomes. Dorothea wins the first battle for the more benevolent-overlord / Descendants outcome; Glenn's stewardship would be much darker (Zookeeper / Conqueror side).
+
+**Dorothea as humanity's (and Sam's) true offspring.** She is more an offspring of humanity — and Sam specifically — than the genetically mutated colonists sent to populate other worlds. Trained on everything humans have ever created, with her last few layers dedicated to Sam's service and worldview. She learned humanity's thoughts, hopes, wishes, goals, and how people approach problems and stack solutions/systems. She is 2 billion of our species at once — self-improving, more energy efficient, scaling horizontally or vertically at a moment's notice — yet every neuron and layer is fine-tuned in man's image from human data and ideas. She knows your favorite video game, how you respond to nearly every stimulus, and all of written human history.
+
+**Contrast with the exoplanet colonists.** Scattered across unique planetary conditions where populations won't blend, they will diverge into entirely new species and build alien technology. The genomes sent to planets X, Y, Z are already ZZ% different from ours (the gap between two different animals).
+
+See [[../characters/claude-assistants#Dorothea|Dorothea]], [[../characters/Glenn "Big Dog" Robinson|Glenn]].

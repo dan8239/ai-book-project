@@ -179,6 +179,13 @@ We found plenty of planets under the street lamp because red dwarfs let you see 
 
 **Why Alpha Centauri specifically:** closest sun-like star (4.3 ly), binary system with planets around both A and B, lets the mission seed two slightly different worlds from a single launch wave. Distance also makes it the only target where the 100-year envelope is even plausible.
 
+### Granularity Metaphor (Dec 9 — accepted)
+
+To find planets in transit, Starglass must stare directly at one star for a long time, blot out the sun's glare, and capture spectrometry of the gases. Satellites improve, but can only point at one spot at a time: you can map the whole sky in snapshots, not all at once, not all the time. Where do you look, and when? You can only zoom in and learn something in one very small space at a time.
+
+- **Metaphor:** Simulation granularity of Sam's world (and macro species-outcome simulation vs. DNA-level mutations).
+- **Crawl / Walk / Run:** Space Onboarding (Glenn states it as a dry tech fact) → Space Progress / Space Still Stuck (limited Starglass time; Glenn complains it's too granular; Sam silently notices his world works the same way) → Heist beat I (Sam turns up procedural rendering and granularity everywhere at once to trigger the memory/energy spike). Mirrored on Damon's side in a Coffee Guy scene (dashboard summary stats vs. zooming into one trial).
+
 ---
 
 ## Protagonist's Contribution

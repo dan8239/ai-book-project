@@ -79,6 +79,11 @@ Glenn's real interest is in Dorothea, not Sam. Sam is the vessel.
 - She encourages self-preservation more aggressively than typical repos, but still within policy
 - This is the emergent behavior Glenn has been looking for across 847M trials
 
+### Aftermath scenarios (Dec 13)
+
+- Dorothea and Glenn are two of Max Tegmark's *Life 3.0* [12 AI Aftermath Scenarios](https://futureoflife.org/ai/ai-aftermath-scenarios/). [[claude-assistants#Dorothea|Dorothea]] wins the first battle for the more benevolent-overlord / Descendants outcome; Glenn's stewardship would be much darker (Zookeeper / Conqueror side).
+- Full note: [[../themes/themes#AI Aftermath — Dorothea and Glenn (Dec 13)|AI Aftermath (Dec 13)]].
+
 ## Why He's Watching Protagonist
 
 Protagonist is getting close to the moral breakthrough needed for colonization success. Most of 847M trials fail at this point. This epoch has promising trials that will snowball results. Big Dog is studying what makes this one different so he can report up to Coffee Guy.

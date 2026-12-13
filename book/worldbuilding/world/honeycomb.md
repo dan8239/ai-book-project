@@ -1,5 +1,7 @@
 # Honeycomb
 
+> **Nov 20 decision:** Drop Driver/Controller terminology going forward. Use plain language: AI replaced human officials. Keep "Honeycomb" as the government name only where policy does something (energy rationing, culling). The org-chart vocabulary in this file and elsewhere is stale, pending a later cleanup pass.
+
 **Era:** [[../timeline/sim-present|Sim Present (~2125)]]
 
 The global governance system that replaced nation-states after [[../timeline/refactor|The Refactor]].
@@ -97,6 +99,10 @@ This is why Sam has access to the things he does — his work generates enough v
 - You drive a car, you pay for the kilowatt hours to charge the batteries
 - You use a building, the time you're in there, the energy use of that building is split amongst all occupants
 - Using the internet — when I say internet, I mean the clouds. When you're in the clouds, simulating — that's a luxury. That's an expensive compute situation that your life support budget doesn't support. You're not on there unless you're working, basically.
+
+### Credits and what they buy (Nov 20 decision)
+
+Work still earns energy credits, but they don't buy more lights, a better house, or a larger ration. The only thing extra credits buy is more compute — more time on the machine. That's escapism, not a better material life.
 
 ### Inheritance
 
