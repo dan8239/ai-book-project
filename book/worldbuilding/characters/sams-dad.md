@@ -53,3 +53,23 @@ The tragedy is that Sam's prevention strategy is identical to his father's behav
 > "Sam's dad DOES die of alcoholism / pulmonary hemorrage. These are reconsilable because crispr is just not repairing things like it does in normal people. Perhaps he's more predisposed to soemthing. Perhaps more nefarious. It fits perfectly. No deaths appear as unnatural"
 
 The alcoholism and the hemorrhage are still exactly what happened. The mechanism underneath: his CRISPR repair rate was quietly throttled — the algorithmic culling doesn't fabricate a cause of death, it just declines to correct one that's already there, or nudges a predisposition. Nothing about his death would ever look unnatural to anyone, including Sam, until Sam later reverse-engineers the reward function and recognizes the pattern in his own family's numbers.
+
+---
+
+## Nov 20 & Nov 27 / Dec 7 decisions (raccoon flashback)
+
+Going forward, drop Driver/Controller terminology (see [[honeycomb]]). Note: Dan is leaning toward making Dad's job the last remaining blue-collar work to be replaced (specific job TBD — options discussed: plant mechanic, lineman, turbine rope tech, welder) rather than a high-level official, to anchor his 100,000,000-reps lament.
+
+**The reps lament (Nov 27).** He had to get 100,000,000 reps himself — a day, a hammer swing at a time. The AI learns off every instance of everyone doing the skill at once, trying 100,000 ways in parallel with reinforcement orders of magnitude faster. Foreshadows the simulation and advanced clock rates.
+
+**Housing.** The "smaller house" is shared housing. The downgrade is visible; neighbors see his lights and his drinking.
+
+**Show the good side, don't tell it.** He makes the night a secret mission and treats Sam as his partner. A neighbor recognizes him on the walk — for a minute he's the big man again (names, jokes, a handshake), then he deflates. He still knows how to read the plant. Physical warmth with Sam: a shoulder ride, a private joke, letting Sam hold the light. Fun drunk who goes too far and then gets sad.
+
+**The bike (Dec 7).** Sam can't ride a bike (air quality is bad enough some kids rarely go out and fear being outside), and Dad is a bit ashamed he never taught him. At a bike-to-work / parking-garage spot with old rusty locked-up bikes, drunk Dad finds WD-40 in a closet, fixes one up quickly, and they take a smaller bike with pegs.
+
+**The key.** His access fob was deactivated when his role was dissolved. An old manual key still opens the plant gate; the mechanical lock was never updated. Sam has never seen a physical key and doesn't know what it is. The system forgot him. Analog things survive what nobody is watching.
+
+**The raccoon.** Killing wild animals is illegal (goats and duck exist; meat is scarce). The raccoon is the forbidden animal he has always wanted to eat, to feel like a real human again — the apes-on-the-savannah rant. He makes Sam eat it. First time Sam sees him break the law.
+
+**Last night.** Charming rant → bitter about being replaced, shaking hands → he hits Sam with the stick. Sam apologizes and fixes the noose. On the walk home it still feels like the best day of Sam's life. Dad stumbles and is dead before he hits the ground (pulmonary hemorrhage). Sudden and too clean; a culling hint, not an explanation. The raccoon did not kill him.

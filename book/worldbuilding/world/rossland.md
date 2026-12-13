@@ -115,6 +115,16 @@ He lives in one of the most interesting physical places on Earth - and he barely
 
 ---
 
+## Nov 20 decisions (raccoon-chapter reference)
+
+Rossland stays a highland surface town (~800 people, 1,400–2,600 m), above the lowlands where hydrogen sulfide pools. Not underground. People still go outside, though air quality is bad enough that some kids rarely or never go out and fear being outside (Dec 7). Energy is counted watt by watt: a building's use is split among whoever is in it, which nudges shared housing.
+
+**Shared housing.** After the downgrade, Dad lives in shared housing, not a private house. Neighbors notice when he keeps lights on late and can't hide the drinking.
+
+**Lights.** Light follows you room to room. Only the occupied room stays lit.
+
+**Waste and the plant.** Centralized processing was solved years before Sam or his dad — not a "garbage era," and not a perfectly closed system. Kitchen compost goes down a chute in the wall, then through pneumatic tubes to a plant on a mid-slope bench at the town's edge (not in the valley; the gas sinks). Receiving hall, sealed digester tanks (biogas gives a local trickle of electricity and heat; compost heat alone cannot make meaningful power), steaming compost rows, sweet-rot smell, gas flare, and a lit overflow edge where fearless raccoons stare into the lights. The fence keeps people out, not animals. Valley floor: sulfide pools, avoid.
+
 ## Links
 
 - [[mountain-facility|Mountain Facility Infrastructure]] - The legacy human settlement beneath

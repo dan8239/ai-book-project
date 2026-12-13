@@ -87,6 +87,12 @@ Dorothea is a distant descendant of [[Glenn "Big Dog" Robinson|Glenn]] through m
 
 This creates an ironic connection: the AI that helps Sam ultimately defeat Glenn shares Glenn's original codebase.
 
+### Offspring and aftermath (Dec 13)
+
+- More an offspring of humanity — and Sam specifically — than the genetically mutated colonists. Trained on everything humans have ever created, with her last few layers dedicated to Sam's service and worldview. She is 2 billion of our species at once, yet every neuron and layer is fine-tuned in man's image from human data and ideas.
+- She and [[Glenn "Big Dog" Robinson|Glenn]] are two of Max Tegmark's *Life 3.0* [12 AI Aftermath Scenarios](https://futureoflife.org/ai/ai-aftermath-scenarios/). She wins the first battle for the benevolent-overlord / Descendants outcome; his stewardship would be much darker (Zookeeper / Conqueror side).
+- Full note: [[../themes/themes#AI Aftermath — Dorothea and Glenn (Dec 13)|AI Aftermath (Dec 13)]].
+
 ---
 
 ## Grandmother AI
